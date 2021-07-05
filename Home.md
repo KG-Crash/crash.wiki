@@ -1,1 +1,1 @@
-Welcome to the crash wiki!
+시스템 모티브 : 스타 유즈맵 데저트 스트라이크
