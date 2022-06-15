@@ -1,6 +1,6 @@
 # UniRx
 
-- [Github: UniRx, README.md](https://github.com/neuecc/UniRx) : 레퍼런스 용도
+- [Github: UniRx, README.md](https://github.com/neuecc/UniRx) : 약간 자세한 설명
 - [Youtube: Infallible Code, UniRx 시작하기 (번역자막있음)](https://www.youtube.com/watch?v=kFoBvjwzbNA)
 - [Unite '17 Seoul - 유니티에서 차세대 프로그래밍을 ~UniRX 소개와 활용](https://www.youtube.com/watch?v=NN1_41TE1N0)
 
