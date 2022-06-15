@@ -1,3 +1,7 @@
+전부 다 본게 아니라서 보고 코멘트 달아주셈
+
+찾은거 있어도 달아주셈
+
 # UniRx
 
 - [Github: UniRx, README.md](https://github.com/neuecc/UniRx) : 약간 자세한 설명
@@ -11,3 +15,6 @@
 - [ZenJect 란 무엇이고 왜 쓰는가?](https://blog.naver.com/raveneer/221122126506)
 - [Zenject 의 Inject Binding 방식들 몇가지 예시](http://lemonheim.blogspot.com/2017/12/zenject-inject-binding.html)
 
+# 두개 짬뽕 자료
+
+- https://github.com/karais89/ZenjectAndUniRxExample
